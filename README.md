@@ -10,7 +10,7 @@ sudo apt install -y build-essential
 ```
 
 ```bash
-brew install fzf gcc llvm make neovim python ripgrep tree-sitter tree-sitter-cli unzip wget -y
+brew -y install fzf gcc llvm make neovim node python ripgrep tree-sitter tree-sitter-cli unzip wget
 ```
 
 Clone this repo into `~/.config/nvim` using SSH.
@@ -30,7 +30,7 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManage
 Install Neovim and dependencies using Chocolately (admin privileges required).
 
 ```pwsh
-choco install fzf gzip llvm make mingw neovim nodejs python ripgrep tree-sitter unzip wget -y
+choco install -y fzf gzip llvm make mingw neovim nodejs python ripgrep tree-sitter unzip wget
 ```
 
 > Note that on Windows, Python may be redirected by default to use the Microsoft Store execution alias before your local installation. To remedy this, go to: `Settings -> Apps -> Advanced app settings -> App execution alias`, find all Python execution aliases, and turn them off.
